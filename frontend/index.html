@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atari Arcade</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- Game selection menu (shown before a game starts) -->
+  <div id="menu">
+    <h1>🕹️ Atari Arcade</h1>
+    <p>Pick a game and start playing!</p>
+    <div id="game-buttons">
+      <!-- Filled in by ui.js once the server tells us which games exist -->
+      <p id="loading-games">Loading games…</p>
+    </div>
+  </div>
+
+  <!-- The game canvas (hidden until a game starts) -->
+  <div id="game-container" class="hidden">
+    <div id="hud">
+      <span id="hud-game-name"></span>
+      <span id="hud-score"></span>
+      <button id="btn-menu">← Menu</button>
+    </div>
+    <canvas id="game-canvas"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlay-content">
+        <h2 id="overlay-title"></h2>
+        <p  id="overlay-subtitle"></p>
+        <button id="btn-restart">Play Again</button>
+        <button id="btn-menu-2">Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Key legend shown during play -->
+  <div id="controls-legend" class="hidden">
+    <span><strong>P1:</strong> W / S</span>
+    <span><strong>P2:</strong> ↑ / ↓</span>
+  </div>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
